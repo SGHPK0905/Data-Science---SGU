@@ -1,0 +1,6 @@
+[submodule "Nam 3/HKII/CS_AI/Code py"]
+	path = Nam 3/HKII/CS_AI/Code py
+	url = https://github.com/SGHPK0905/SOA_AI.git
+[submodule "Nam 3/HKII/Tính Toán Thông Minh"]
+	path = Nam 3/HKII/Tính Toán Thông Minh
+	url = https://github.com/SGHPK0905/Intelligent-Computing.git
