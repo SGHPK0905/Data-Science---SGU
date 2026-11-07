@@ -1,0 +1,6 @@
+origin,target_date,target,predicted_visits,recent28day_reference,increase_threshold,change_pct,error_band_low,error_band_high,estimated_increase,clear_increase_over_error_band,latest_available_visits,already_above_threshold,horizon_days,model,split,actual_increase,selected_on_validation
+2013-12-26,2013-12-27,366.0,375.0,302.64285714285717,332.9071428571429,23.908425772952558,301.0,449.0,True,False,375.0,True,1,LastAvailableCount,test,True,True
+2013-12-26,2013-12-28,461.0,375.0,302.64285714285717,332.9071428571429,23.908425772952558,283.0,467.0,True,False,375.0,True,2,LastAvailableCount,test,True,True
+2013-12-26,2013-12-29,480.0,375.0,302.64285714285717,332.9071428571429,23.908425772952558,303.0,447.0,True,False,375.0,True,3,LastAvailableCount,test,True,True
+2013-12-26,2013-12-30,502.0,375.0,302.64285714285717,332.9071428571429,23.908425772952558,308.0,442.0,True,False,375.0,True,4,LastAvailableCount,test,True,True
+2013-12-26,2013-12-31,493.0,375.0,302.64285714285717,332.9071428571429,23.908425772952558,323.0,427.0,True,False,375.0,True,5,LastAvailableCount,test,True,True

@@ -7,3 +7,6 @@
 [submodule "Nam 3/HKII/Big Data/PrjBigData"]
 	path = Nam 3/HKII/Big Data/PrjBigData
 	url = https://github.com/SGHPK0905/Bigdata.git
+[submodule "Nam 4/PPNCKH/Project"]
+	path = Nam 4/PPNCKH/Project
+	url = https://github.com/SGHPK0905/PPNCKH_5Bros.git

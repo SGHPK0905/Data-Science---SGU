@@ -1,0 +1,25 @@
+{
+  "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0153099",
+  "download": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0153099.s001&type=supplementary",
+  "source_sha256": "96ffd0f1eabea2b1a258a4f8803d1d406c434b0bd94f0429b105a63236030eff",
+  "endpoint": "Respiratory ER visits, 10 urban Beijing hospitals, not incident disease or all-city cases",
+  "horizons_days": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "current_day_PM_weather_available": "after end of origin day; historical availability assumption, not validated operational latency",
+  "latest_available_health_count": "origin minus 1 day; assumed reporting delay",
+  "train": "Jan29–Jun30 labels",
+  "tuning": "Jul–Aug labels",
+  "calibration": "Sep labels",
+  "test": "Oct–Dec labels",
+  "refit": "train + validation, frozen before September",
+  "no_future_inputs": true,
+  "rise_definition": "predicted visits >= 110% of previous 28-day mean (through origin-1); exploratory operational threshold, not a clinical cutoff",
+  "interval": "September empirical absolute errors, nominal 90%; time dependence/drift means no guaranteed coverage",
+  "model": "L2-penalized additive B-spline Poisson regression, not a reproduction of the original paper GAM",
+  "limits": "One year; no external-city validation; test already seen in previous work; added benchmark is exploratory. Increase is not proof that PM caused it."
+}
