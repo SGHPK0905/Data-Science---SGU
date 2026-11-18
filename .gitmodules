@@ -10,3 +10,6 @@
 [submodule "Nam 4/PPNCKH/Project"]
 	path = Nam 4/PPNCKH/Project
 	url = https://github.com/SGHPK0905/PPNCKH_5Bros.git
+[submodule "Nam 4/Visualize Data/project"]
+	path = Nam 4/Visualize Data/project
+	url = https://github.com/SGHPK0905/-CyberViz5.git
