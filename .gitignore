@@ -1,0 +1,17 @@
+# Sensitive credentials
+github-recovery-codes.txt
+
+# Office temporary lock files
+~$*
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Temporary report build artifacts
+Nam 4/Visualize Data/.report_work/
+
+# Windows Zone.Identifier metadata
+*_Zone.Identifier

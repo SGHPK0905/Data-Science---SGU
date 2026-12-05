@@ -16,3 +16,6 @@
 [submodule "Nam 4/DeepLearning/Team"]
 	path = Nam 4/DeepLearning/Team
 	url = https://github.com/SGHPK0905/DeepLearning_3SV_DDU1231.git
+[submodule "Nam 4/DeepLearning/Baitap"]
+	path = Nam 4/DeepLearning/Baitap
+	url = https://github.com/SGHPK0905/SGU_DeepLearning_NguyenTruongCaoSon.git
